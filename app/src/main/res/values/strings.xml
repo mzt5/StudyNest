@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudyNest</string>
+    <string name="app_tagline">Your courses, deadlines and focus time in one place</string>
+
+    <!-- Screen titles -->
+    <string name="title_courses">My Courses</string>
+    <string name="title_tasks">All Tasks</string>
+    <string name="title_course_tasks">Course Tasks</string>
+    <string name="title_add_task">New Task</string>
+    <string name="title_task_detail">Task Details</string>
+    <string name="title_focus">Focus Timer</string>
+    <string name="title_stats">Statistics</string>
+
+    <!-- Dashboard -->
+    <string name="greeting_morning">Good morning 👋</string>
+    <string name="greeting_afternoon">Good afternoon 👋</string>
+    <string name="greeting_evening">Good evening 👋</string>
+    <string name="stat_courses">Courses</string>
+    <string name="stat_pending">Pending</string>
+    <string name="stat_minutes">Minutes</string>
+    <string name="section_quick_actions">Quick actions</string>
+    <string name="menu_courses">Courses</string>
+    <string name="menu_courses_sub">Add and manage</string>
+    <string name="menu_tasks">Tasks</string>
+    <string name="menu_tasks_sub">Search and track</string>
+    <string name="menu_add_task">Add Task</string>
+    <string name="menu_add_task_sub">New deadline</string>
+    <string name="menu_focus">Focus</string>
+    <string name="menu_focus_sub">Pomodoro timer</string>
+    <string name="menu_stats">Statistics</string>
+    <string name="menu_stats_sub">Progress per course and total study time</string>
+
+    <!-- Courses -->
+    <string name="empty_courses">No courses yet.\nTap + to add your first course.</string>
+    <string name="no_instructor">No instructor set</string>
+    <string name="instructor_fmt">Instructor: %1$s</string>
+    <string name="dialog_add_course_title">Add Course</string>
+    <string name="hint_course_name">Course name</string>
+    <string name="hint_course_code">Course code (e.g. CS475)</string>
+    <string name="hint_instructor">Instructor (optional)</string>
+    <string name="dialog_delete_course_title">Delete course?</string>
+    <string name="dialog_delete_course_msg">%1$s and its %2$d task(s) and focus sessions will be permanently deleted.</string>
+    <string name="cd_delete_course">Delete course</string>
+    <string name="cd_add">Add</string>
+
+    <!-- Tasks -->
+    <string name="hint_search">Search title, type, notes or course</string>
+    <string name="showing_course_fmt">Showing tasks for %1$s</string>
+    <string name="empty_tasks">No tasks here yet.\nTap + to add one.</string>
+    <string name="empty_search">No tasks match your search.</string>
+    <string name="task_meta_fmt">%1$s • %2$s</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_pending">Pending</string>
+
+    <!-- Add task -->
+    <string name="label_course">Course</string>
+    <string name="label_type">Type</string>
+    <string name="label_due_date">Due date</string>
+    <string name="label_priority">Priority</string>
+    <string name="hint_task_title">Task title</string>
+    <string name="hint_notes">Notes (optional)</string>
+    <string name="hint_pick_date">Pick a due date</string>
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+    <string name="no_courses_title">No courses yet</string>
+    <string name="no_courses_msg">Every task belongs to a course. Add a course first, then come back here.</string>
+    <string name="action_go_to_courses">Go to courses</string>
+
+    <!-- Task details -->
+    <string name="label_status">Status</string>
+    <string name="label_time_left">Time left</string>
+    <string name="label_notes">Notes</string>
+    <string name="no_notes">No notes for this task.</string>
+    <string name="course_full_fmt">%1$s – %2$s</string>
+    <string name="dialog_delete_task_title">Delete task?</string>
+    <string name="dialog_delete_task_msg">\"%1$s\" will be permanently deleted.</string>
+    <string name="action_study_now">Study for this now</string>
+
+    <!-- Focus -->
+    <string name="label_duration">Session length</string>
+    <string name="duration_1">1 min (demo)</string>
+    <string name="duration_25">25 min</string>
+    <string name="duration_50">50 min</string>
+    <string name="timer_ready">Ready when you are</string>
+    <string name="timer_focusing">Focusing…</string>
+    <string name="timer_paused">Paused</string>
+    <string name="dialog_save_session_title">End session early?</string>
+
+    <!-- Stats -->
+    <string name="overall_progress">Overall progress</string>
+    <string name="overall_detail_fmt">%1$d of %2$d tasks completed</string>
+    <string name="percent_fmt">%1$d%%</string>
+    <string name="label_minutes_studied">Minutes studied</string>
+    <string name="label_sessions">Focus sessions</string>
+    <string name="section_per_course">Per course</string>
+    <string name="col_course">Course</string>
+    <string name="col_tasks">Tasks</string>
+    <string name="col_done">Done</string>
+    <string name="col_progress">Progress</string>
+    <string name="col_minutes">Min</string>
+    <string name="stats_empty">Add courses and tasks to see statistics.</string>
+
+    <!-- Actions -->
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save_task">Save Task</string>
+    <string name="action_mark_done">Mark as done</string>
+    <string name="action_mark_pending">Mark as pending</string>
+    <string name="action_start">Start</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop</string>
+
+    <!-- Validation and toasts -->
+    <string name="error_required">This field is required</string>
+    <string name="toast_error">Something went wrong. Please try again.</string>
+    <string name="toast_course_added">Course %1$s added</string>
+    <string name="toast_course_deleted">Course deleted</string>
+    <string name="toast_task_added">Task \"%1$s\" added</string>
+    <string name="toast_task_deleted">Task deleted</string>
+    <string name="toast_task_done">Nice! \"%1$s\" marked as done</string>
+    <string name="toast_task_reopened">\"%1$s\" moved back to pending</string>
+    <string name="toast_task_missing">This task no longer exists</string>
+    <string name="toast_pick_date">Please pick a due date</string>
+    <string name="toast_need_course">Please add a course first</string>
+    <string name="toast_session_too_short">Session was under a minute, so it was not saved</string>
+
+    <plurals name="course_task_count">
+        <item quantity="one">%1$d task • %2$d pending</item>
+        <item quantity="other">%1$d tasks • %2$d pending</item>
+    </plurals>
+    <plurals name="tasks_found">
+        <item quantity="one">%d task</item>
+        <item quantity="other">%d tasks</item>
+    </plurals>
+    <plurals name="dialog_save_session_msg">
+        <item quantity="one">You studied for %d minute. Save it to your statistics?</item>
+        <item quantity="other">You studied for %d minutes. Save it to your statistics?</item>
+    </plurals>
+    <plurals name="toast_session_saved">
+        <item quantity="one">Saved %1$d minute of study for %2$s</item>
+        <item quantity="other">Saved %1$d minutes of study for %2$s</item>
+    </plurals>
+</resources>

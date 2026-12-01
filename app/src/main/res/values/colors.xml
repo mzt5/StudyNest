@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#3730A3</color>
+    <color name="primary_light">#E0E7FF</color>
+    <color name="accent">#F59E0B</color>
+    <color name="background">#F4F5FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="success">#16A34A</color>
+    <color name="priority_high">#DC2626</color>
+    <color name="priority_medium">#F59E0B</color>
+    <color name="priority_low">#0EA5E9</color>
+    <color name="table_stripe">#F1F2FA</color>
+    <color name="table_header">#E0E7FF</color>
+    <color name="tile_courses">#EEF2FF</color>
+    <color name="tile_tasks">#FEF3C7</color>
+    <color name="tile_add">#DCFCE7</color>
+    <color name="tile_focus">#FCE7F3</color>
+    <color name="tile_stats">#E0F2FE</color>
+    <color name="ic_launcher_background">#4F46E5</color>
+</resources>

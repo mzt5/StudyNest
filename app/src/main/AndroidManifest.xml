@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.StudyNest">
+
+        <!-- 1. Dashboard (launcher) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.StudyNest.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 2. Courses list -->
+        <activity
+            android:name=".CoursesActivity"
+            android:label="@string/title_courses"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- 3. Tasks list (search + optional course filter) -->
+        <activity
+            android:name=".TasksActivity"
+            android:label="@string/title_tasks"
+            android:parentActivityName=".MainActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- 4. Add task form -->
+        <activity
+            android:name=".AddTaskActivity"
+            android:label="@string/title_add_task"
+            android:parentActivityName=".TasksActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- 5. Task details -->
+        <activity
+            android:name=".TaskDetailActivity"
+            android:label="@string/title_task_detail"
+            android:parentActivityName=".TasksActivity" />
+
+        <!-- 6. Focus timer (keeps running through rotation) -->
+        <activity
+            android:name=".FocusActivity"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:label="@string/title_focus"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- 7. Statistics -->
+        <activity
+            android:name=".StatsActivity"
+            android:label="@string/title_stats"
+            android:parentActivityName=".MainActivity" />
+    </application>
+
+</manifest>
